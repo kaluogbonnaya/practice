@@ -1,0 +1,317 @@
+*
+{
+    padding : 0px;
+    margin : 0px;
+    box-sizing :border-box;
+}
+
+.navbar {
+    display : flex;
+    background-color : grey;
+    align-items: center;
+    justify-content: space-between;
+    height: 52px;
+
+}
+.navigation{
+    list-style : none;
+    display : flex;
+    margin-left: auto;
+}
+.navbar a {
+       text-decoration: none;
+   padding: 10px 21px;
+   color: white;
+
+}
+.toggler{
+    display: none;
+}
+.navbar a:not([class='logo']):hover{
+   background-color: orangered;
+}
+
+.hero{
+     height: 100vh;
+ background-color: rgb(36, 36, 36);
+ background-image: url("./carr.jpg");
+ 
+ background-size :cover;
+ background-position: 0px -300px; 
+ align-content: center; 
+ text-align: center;
+ /* background-blend-mode: overlay; */
+ color: #fff;
+}
+.banner>h1{
+    font-size: 3rem;
+    line-height: 4rem;
+    
+}
+.welcome{
+      background: linear-gradient(to right, rgb(226, 197, 12),68%, rgb(12, 232, 221));
+  background-clip: text;
+  -webkit-text-stroke: 1px;
+  -webkit-text-stroke-color: orangered;
+  color: transparent;
+  text-shadow: 3px 3px 4px rgb(26, 26, 26);
+}
+
+.cta{
+        text-decoration: none;
+    display: inline-block;
+    margin-top: .52rem;
+    padding: 13px 23px;
+    background-color: orange;
+    color: #222;
+    border-radius: 5px;
+}
+.d-flex{
+        display: flex;
+    flex-wrap: wrap;
+    padding: 8rem 0rem;
+
+}
+.d-flex>div{
+    width: 50%;
+    gap: 1rem;
+}
+.img2{
+        width : 500px;
+    background-size:contain  ;
+    border-radius: 40% 40% 30px 30px;
+    box-shadow: 6px 6px 8px red;
+    filter: grayscale(0%);
+    &:hover{
+        filter:grayscale(100%)
+        
+    }
+}
+
+.afford{
+    afford{
+    align-content: center;
+    padding-left: 1rem;
+}
+}
+
+.afford>h2{
+     font-size: 2.45rem;
+ color: #333;
+ line-height: 3rem;
+}
+
+.afford>p>a{
+      display: inline-block;
+  margin-top: 1rem;
+  padding: 8px 23px;
+  background-color: darkviolet;
+  border-radius: 5px;
+  line-height: 2rem;
+  color: #efefef;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: background-color 1s ease-in-out;
+  &:hover{
+      background-color: rgb(86, 3, 122);
+}
+}
+
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #efefef; */
+    
+    padding: 2rem 0rem;
+}
+
+.cards{
+     width : 18rem;
+ background-color: #fff;
+ padding: 9px;
+ border-radius: 1rem;
+ overflow: hidden;
+ box-shadow: 3px 3px 4px #3333338d;
+}
+
+.card-thumb{
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.card-header>span{
+    font-size: 13px;
+}
+
+.faq{
+ margin:60px 0xp;
+ width: 30%;
+ justify-self: center;
+}
+details{
+   margin: 32px  0px;
+   border-radius: 9px;
+   padding: 11px;
+   border : 1px solid gainsboro;
+}
+ details>p{
+   background-color: #efefef;
+   /* color:red; */
+   padding :4px;
+   border-radius : 3px;
+   
+ }
+
+ .gridbox{
+    display :grid;
+    grid-template-columns: 250px 250px 250px;
+    grid-template-rows: 250px 250px;
+    gap: 50px;
+    padding: 2rem;
+    justify-content: center;
+}
+
+.box{
+      background-color: #dfdfdf;
+  
+  border-radius: 15px;
+}
+.box:nth-child(even){
+
+    background-color:darkviolet;
+}
+
+.box:nth-child(5){
+    grid-row-start: span 3;
+    background-color:GREEN;
+}
+ .box:nth-child(2){
+    grid-column-start: span 2;
+    background-color: green;
+}
+.box:hover{
+    outline: 1px solid goldenrod;
+    outline-offset: 4px;
+    
+}
+.box{
+    position :relative;
+    padding: 1rem;
+    /* background-image: url(./clean.jpg); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:  center;
+    background-blend-mode: overlay;
+
+}
+
+.logo{
+    position :absolute;
+    width : 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+.box img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    border-radius: 15px;
+
+}
+
+.container-box{
+   display:flex;
+   gap:1rem;
+}
+
+.card-box{
+   outline:1px solid powerblue;
+   padding:1rem;
+   border-radius:16px;
+   height:18rem;
+   background-color:#efefef;
+   perspective:500px;
+}
+
+.card-box>div{
+    height:100%;
+    width:100%;
+    justify-content:center;
+    align-content:center;
+   background-color:rgb(204,137,137);
+   transition: all 500ms ease-in-out;
+   transform-style: preserve-3d;
+   backface-visibility: hidden ;
+
+   &:hover{
+    transform: rotateY(160deg);
+   }
+}
+
+.animframe{
+   height:50vh;
+   background-image: url('./imagefolder/carr.jpg');
+   
+   
+}
+.ball{
+   width: 300px;
+   height: 300px;
+   border-radius: 50%;
+    background-color: transparent;
+    backdrop-filter: blur (10px);
+    border:50px dotted rgba(148, 0, 211,0.123);
+    animation: random 1s linear infinite;
+}
+
+@keyframes random{
+   0%,from{
+       transform: translate3D(0,0,0);
+   }
+   25%{
+       transform: translate3D(45px, 0px, 50px);
+   }
+   75%{
+       transform: translate3D(455px, 55px, 350px);
+   }
+   100%{
+       transform: translate3d(0,0,0);
+   }
+}
+
+@media only screen and (max-width: 768px){
+   .cards-container{
+       flex-direction: column;
+   }
+   .cards{
+       width: 83%;
+   }
+   .d-flex{
+       flex-direction: column;
+   }
+   .d-flex>div{
+       width: 84%;
+       margin: auto;
+   }
+   .cards:nth-child(4){
+       order: 2 !important;
+   }
+   .d-flex>div:first-child{
+       order: 2;
+       margin-top: 2rem;
+   }
+}
+   .hero{
+       background-position: center;
+       background-size:cover;
+   }
